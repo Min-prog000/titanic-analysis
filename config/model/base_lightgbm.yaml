@@ -3,7 +3,7 @@ data:
 
 model:
   num_leaves: 13
-  max_depth: 6
+  max_depth: 4
   learning_rate: 0.001
   min_child_samples: 13
   subsample: 0.9

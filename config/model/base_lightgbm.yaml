@@ -7,8 +7,8 @@ model:
   learning_rate: 0.001
   min_child_samples: 13
   subsample: 0.9
-  subsample_freq: 6
-  n_estimators: 2000 # num_iterations
+  subsample_freq: 5
+  n_estimators: 100 # num_iterations
   objective: "binary"
   colsample_bytree: 0.8
   reg_alpha: 2.5
